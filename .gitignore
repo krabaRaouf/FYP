@@ -1,0 +1,13 @@
+# Python cache and bytecode
+__pycache__/
+*.pyc
+
+# OS / editor junk
+.DS_Store
+.env
+.vscode/
+.idea/
+
+# Ignore all data
+data/
+
